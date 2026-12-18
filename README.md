@@ -1,12 +1,23 @@
-# Doyita Das
+# Hi there, I'm Doyita Das 👋
 
-## Contact & Current Status
 - **Email:** doyitadas2026@gmail.com
 - **Current Course:** BBA General
-- **Current Status:** Pursuing BGC
+- **Institution:** Pursuing at BGC
 
-## Academic Background
-| Qualification | Marks |
+## 📚 Academic Profile
+
+| Milestone | Score |
 | :--- | :--- |
-| **10th Marks** | 333 |
-| **12th Marks** | 256 |
+| **10th Standard** | `384` |
+| **12th Standard** | `309` |
+| **Undergraduate** | BBA General (Pursuing at BGC) |
+
+## 💼 Interests & Focus
+
+- Business Administration & Management fundamentals
+- Organization, communication, and analytical skills
+- Building projects and learning practical tools for business workflows
+
+## 📫 Contact
+
+Feel free to reach out via email at **doyitadas2026@gmail.com**.
